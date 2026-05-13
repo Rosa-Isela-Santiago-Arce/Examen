@@ -1,0 +1,54 @@
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#313434;
+    font-family:sans-serif;
+}
+
+.ventana{
+    width:700px;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.barra{
+    background:#8b9292;
+    padding:10px;
+    color:white;
+    font-size:20px;
+}
+
+.contenedor{
+    background:white;
+    padding:15px;
+}
+
+.agregar{
+    display:flex;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.agregar input{
+    flex:1;
+    padding:10px;
+}
+
+.agregar button{
+    padding:10px;
+    cursor:pointer;
+}
+
+.tabla{
+    border:1px solid #ccc;
+    min-height:200px;
+    padding:10px;
+}
+
+.producto{
+    padding:8px;
+    border-bottom:1px solid #ddd;
+}

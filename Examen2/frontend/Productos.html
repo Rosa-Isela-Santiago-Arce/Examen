@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Productos</title>
+    <link rel="stylesheet" href="Productos.css">
+</head>
+
+<body>
+
+    <div class="ventana">
+
+        <div class="barra">
+            <p>Productos</p>
+        </div>
+
+        <div class="contenedor">
+
+            <form id="FormularioNuevo" class="agregar">
+
+                <input
+                    id="InputProducto"
+                    type="text"
+                    placeholder="Escribe un producto..."
+                >
+
+                <button type="submit">
+                    Agregar
+                </button>
+
+            </form>
+
+            <div class="tabla" id="listaProductos">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="ObtenerProductos.js"></script>
+    <script src="index.js"></script>
+
+</body>
+</html>
